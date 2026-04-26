@@ -1,0 +1,36 @@
+.user-stories-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 150px;
+  background-color: #fafafa;
+  border-bottom: 1px solid #dbdbdb;
+  padding: 20px 0px;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+}
+
+.slick-wrapper {
+  width: 90%;
+  max-width: 900px;
+}
+
+/* Ensuring standard slick arrows are visible on desktop */
+.slick-prev:before,
+.slick-next:before {
+  color: #262626;
+  font-size: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .user-stories-container {
+    padding: 30px 0px;
+  }
+}

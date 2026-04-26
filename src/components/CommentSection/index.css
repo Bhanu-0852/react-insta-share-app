@@ -1,0 +1,22 @@
+.comments-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  margin-top: 8px;
+}
+
+.comment-item {
+  margin-bottom: 4px;
+}
+
+.comment-text {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: #262626;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.comment-user-name {
+  font-weight: bold;
+}

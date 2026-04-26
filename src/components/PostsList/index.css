@@ -1,0 +1,42 @@
+.feed-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  min-height: 50vh;
+  background-color: #fafafa;
+  padding-top: 24px;
+  padding-bottom: 40px;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+  width: 100%;
+}
+
+.posts-list-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+}
+
+.post-list-item {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Adjustments for smaller screens to ensure cards don't touch the edges */
+@media screen and (max-width: 650px) {
+  .posts-list-container {
+    width: 95%;
+  }
+}
